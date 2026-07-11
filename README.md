@@ -27,11 +27,8 @@
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="500">
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
 
 # 👋 About Me
 
@@ -214,19 +211,6 @@ Graduated • **May 2026**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
 
-# 📬 Connect With Me
-
-<div align="center">
-
-🌐 **Portfolio:** https://pokhrelsandesh.com.np
-📍 **Location:** Pokhara, Gandaki, Nepal
-📧 **Email:** sandeshpokhrel2026@gmail.com
-💼 **LinkedIn:** https://www.linkedin.com/in/sandesh-pokhrel7/
-🐙 **GitHub:** https://github.com/viperofficailll
-🐦 **X / Twitter:** https://x.com/_Sandeshpokhrel
-🧩 **LeetCode:** https://leetcode.com/u/yVp9C2Vzhs/
-
-</div>
 
 <div align="center">
 
