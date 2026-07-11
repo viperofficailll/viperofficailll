@@ -27,6 +27,7 @@
 
 <br/>
 
+
 </div>
 
 
@@ -212,9 +213,8 @@ Graduated • **May 2026**
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
 
 
-<div align="center">
 
-> *"First, solve the problem. Then, write clean, scalable code."*
+### ⭐ *"First, solve the problem. Then, write clean, scalable code."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=120&section=footer"/>
 
