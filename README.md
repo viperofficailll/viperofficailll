@@ -71,14 +71,6 @@ const sandesh = {
 - 🎯 Aiming to grow into a **Backend Developer + AI Engineer**
 - 📫 Reach me at **sandeshpokhrel2026@gmail.com**
 
-<div align="center">
-
-<marquee behavior="scroll" direction="left" scrollamount="6">
-⚡ Always shipping &nbsp;&nbsp;•&nbsp;&nbsp; 🧠 Always learning &nbsp;&nbsp;•&nbsp;&nbsp; 🐳 Docker everything &nbsp;&nbsp;•&nbsp;&nbsp; 📨 Async by default &nbsp;&nbsp;•&nbsp;&nbsp; 🔌 Real-time first &nbsp;&nbsp;•&nbsp;&nbsp; ☸️ Kubernetes curious
-</marquee>
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
 
 # 🛠️ Tech Stack
@@ -120,53 +112,23 @@ const sandesh = {
 
 # 🚀 Featured Projects
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+- 🍽️ Serveio — Real-time food ordering and restaurant management platform.  
+  `Node.js` • `Express` • `PostgreSQL` • `Prisma` • `WebSockets` • `BullMQ` • `Docker` • `React`
 
-### 🍽️ Serveio
-Real-time food ordering and restaurant management platform.
+- 🚌 Bus Booking System — Online bus reservation platform with auth, seat booking and eSewa payment.  
+  `React` • `Node.js` • `Express` • `PostgreSQL` • `JWT`
 
-`Node.js` • `Express` • `PostgreSQL` • `Prisma` • `WebSockets` • `BullMQ` • `Docker` • `React`
+- 💬 Real-Time Chat Application — Microservice-based chat app using RabbitMQ and WebSockets.  
+  `Node.js` • `RabbitMQ` • `WebSockets` • `PostgreSQL` • `Docker`
 
-</td>
-<td width="50%" valign="top">
-
-### 🚌 Bus Booking System
-Online bus reservation platform with auth, seat booking and eSewa payment.
-
-`React` • `Node.js` • `Express` • `PostgreSQL` • `JWT`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💬 Real-Time Chat Application
-Microservice-based chat app using RabbitMQ and WebSockets.
-
-`Node.js` • `RabbitMQ` • `WebSockets` • `PostgreSQL` • `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 Chill Store
-Modern e-commerce app with responsive frontend and backend services.
-
-`React` • `Node.js` • `Express` • `PostgreSQL`
-
-</td>
-</tr>
-</table>
+- 🛒 Chill Store — Modern e-commerce app with responsive frontend and backend services.  
+  `React` • `Node.js` • `Express` • `PostgreSQL`
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
 
 # 📈 GitHub Statistics
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=viperofficailll&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viperofficailll&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/>
 
@@ -184,15 +146,7 @@ Modern e-commerce app with responsive frontend and backend services.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
 
-# 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=viperofficailll&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
-
-# 🎓 Education
+#  Education
 
 **Bachelor of Computer Engineering**
 Gandaki College of Engineering and Science
