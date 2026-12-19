@@ -45,7 +45,8 @@ const sandesh = {
 
   experience: {
     company: "Drona Intelligence",
-    position: "Backend Developer Intern",
+    position: "Junior Developer",
+    period: "March 2026 - September 2026",
   },
 
   focus: [
@@ -65,7 +66,7 @@ const sandesh = {
 ```
 
 - 🚀 Backend Developer focused on scalable APIs and distributed systems
-- 💼 Backend Developer Intern at **Drona Intelligence**
+- 💼 Junior Developer at **Drona Intelligence** (March 2026 - September 2026)
 - 🧩 Passionate about Microservices, RabbitMQ, WebSockets and Backend Architecture
 - 🐍 Currently learning Python, Machine Learning, and AI Engineering
 - 🎯 Aiming to grow into a **Backend Developer + AI Engineer**
@@ -98,15 +99,15 @@ const sandesh = {
 
 # 💼 Experience
 
-## Backend Developer Intern — Drona Intelligence
+## Junior Developer — Drona Intelligence
+**March 27, 2026 - September 27, 2026**
 
-- Built and maintained RESTful APIs using Node.js and Express
-- Worked within a microservices architecture
-- Implemented asynchronous communication using RabbitMQ
-- Built real-time functionality with WebSockets
-- Developed React applications using Redux Toolkit, RTK Query, Tailwind CSS, React Hook Form and Zod
-- Wrote automated tests integrated with GitHub Actions
-- Containerized applications using Docker and published images to Docker Hub
+- Built and maintained backend services and RESTful APIs
+- Worked with databases and database management
+- Implemented authentication for backend applications
+- Supported deployment using Docker and containerized environments
+- Collaborated with senior team members on development tasks
+- Performed testing and debugging to improve application reliability
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
 
@@ -115,13 +116,22 @@ const sandesh = {
 - 🍽️ Serveio — Real-time food ordering and restaurant management platform.  
   `Node.js` • `Express` • `PostgreSQL` • `Prisma` • `WebSockets` • `BullMQ` • `Docker` • `React`
 
-- 🚌 Bus Booking System — Online bus reservation platform with auth, seat booking and eSewa payment.  
+- 🏠 [Aau Ghar Banau](https://github.com/viperofficailll/Aau-Ghar-Banau) — AI-powered home design app that analyzes blueprints and generates new designs.<br/>
+  `React` • `Node.js` • `MongoDB` • `ResNet50` • `GAN` • `PyTorch`
+
+- 📋 [Project Hub](https://github.com/viperofficailll/Project-Hub) — Kanban project management system with drag-and-drop tasks, team collaboration, and analytics.<br/>
+  `ASP.NET Core MVC` • `C#` • `Bootstrap 5` • `SQL Server`
+
+- 🎮 [Chill Android Games](https://github.com/viperofficailll/Chill-Android-Games) — Offline mini-game collection featuring Tic-Tac-Toe, Snakes, and Guess the Number.<br/>
+  `Kotlin` • `Android`
+
+- 🚌 [Bus Booking System](https://github.com/viperofficailll/Bus-booking) — Online bus reservation platform with auth, seat booking and eSewa payment.<br/>
   `React` • `Node.js` • `Express` • `PostgreSQL` • `JWT`
 
 - 💬 Real-Time Chat Application — Microservice-based chat app using RabbitMQ and WebSockets.  
   `Node.js` • `RabbitMQ` • `WebSockets` • `PostgreSQL` • `Docker`
 
-- 🛒 Chill Store — Modern e-commerce app with responsive frontend and backend services.  
+- 🛒 [Chill Store](https://github.com/viperofficailll/Chill-Store) — Modern e-commerce app with responsive frontend and backend services.<br/>
   `React` • `Node.js` • `Express` • `PostgreSQL`
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f172a&height=3&width=100%25" width="100%"/>
